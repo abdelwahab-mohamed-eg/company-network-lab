@@ -34,7 +34,7 @@ Departments and headcount used for sizing:
 
 ## Topology
 
-![Network diagram](diagrams/network-diagram.png)
+![Network diagram](network-diagram.png)
 
 ## Design summary
 
