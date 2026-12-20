@@ -8,7 +8,7 @@ The lab is built for **Cisco Packet Tracer**. It is written so that someone can 
 
 | Item | What it is |
 | --- | --- |
-| `diagrams/network-diagram.png` | The topology: devices, links, VLANs and subnets |
+| `network-diagram.png` | The topology: devices, links, VLANs and subnets |
 | `addressing-table.md` | The VLSM addressing plan, every subnet, gateway, usable range and VLAN ID |
 | `vlan-plan.md` | VLAN list, port assignments per switch, trunk and access port plan |
 | `build-guide.md` | The order to build the lab in, and the tests that prove it works |
